@@ -74,7 +74,7 @@ function Signup(){
                   </div>
                 
                   <button type="submit" className="botn">
-                    <i className="fas fa-sign-in-alt me-3"></i>Sign up
+                    <i className="fas fa-sign-in-alt me-3"></i>Signup
                   </button>
                </form>
                <div className="to_login">
