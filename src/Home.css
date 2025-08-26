@@ -1,0 +1,143 @@
+.hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f7fafd;
+  padding: 48px 64px 48px 100px;
+  border-radius: 16px;
+  position: relative;
+  overflow: hidden;
+  min-height: 91.5vh;
+  background-image: url('6dbe2d8a7883cfc6a9956b480ca9a529.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  flex-wrap: wrap;
+}
+
+.hero-left {
+  flex: 1.2;
+  z-index: 2;
+  padding-left: 100px;
+}
+
+.hero-tagline {
+  color: #2d3a5b;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.hero-title {
+  color: #58ea34;
+  font-size: 2.8rem;
+  font-weight: 650;
+  margin: 16px 0 12px 0;
+  line-height: 1.2;
+}
+
+.hero-desc {
+  color: #40485a;
+  font-size: 1rem;
+  margin-bottom: 32px;
+  max-width: 420px;
+  font-style: oblique;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.btn-green {
+  background-color: #58ea34;
+  color: #ffffff;
+  border: 2px solid #58ea34;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-green:hover {
+  color: #141614;
+  background-color: transparent;
+  border-color: #2ef107;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: #181c24;
+  border: 2px solid #222631;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+.hero-image{
+  width: 600px;
+  height: 400px;
+  padding-right:100px
+}
+
+.btn-outline:hover {
+  color: #232823;
+  border-color: #50e040;
+}
+
+.btn-icon {
+  margin-right: 8px;
+}
+
+/* ------------------- ✅ Mobile View CSS ------------------- */
+@media only screen and (max-width: 600px) {
+  .hero-container {
+    flex-direction: column;
+    padding: 24px;
+    min-height: auto;
+    border-radius: 0;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .hero-left {
+    padding-left: 0;
+    flex: 1;
+  }
+
+  .hero-title {
+    font-size:1.5em;
+  }
+
+  .hero-desc {
+    font-size: 0.95rem;
+    margin-bottom: 24px;
+    max-width:auto;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+
+  }
+  .hero-image{
+      max-width: 250px;
+      max-height: 230px;
+      text-align: center;
+      padding-right: 1px;
+  }
+
+  .btn-green,
+  .btn-outline {
+    max-width:50%;
+    text-align: center;
+    font-size: small;
+    padding:5px 10px 10px 5px;
+  
+  }
+}

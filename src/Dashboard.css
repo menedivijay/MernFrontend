@@ -1,0 +1,16 @@
+.content{
+    padding-top: 200px;
+    
+}
+.container{
+   background: #54e3a0;
+   background: linear-gradient(283deg, rgba(84, 227, 160, 1) 0%, rgba(166, 227, 196, 1) 4%, rgba(121, 217, 163, 1) 10%, rgba(51, 196, 109, 1) 19%, rgba(98, 227, 141, 1) 39%, rgba(58, 240, 115, 1) 53%, rgba(152, 237, 176, 1) 71%, rgba(85, 242, 127, 1) 86%, rgba(185, 250, 201, 1) 98%);
+   min-height: 91.6vh;
+   max-width: 100%;
+   
+}
+.content h1{
+    font-style: inherit;
+    font-size: 300;
+    
+}
